@@ -17,4 +17,6 @@
   </tr>
 </table>
 
-![Jogo da Cobrinha](https://raw.githubusercontent.com/alanmiranda-dev/alanmiranda-dev/output/github-snake-dark.svg)
+
+![Jogo da Cobrinha](https://raw.githubusercontent.com/alanmiranda-dev/alanmiranda-dev/output/github-snake-dark.svg?v=2)
+
